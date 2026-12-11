@@ -61,9 +61,9 @@ Check out my profile [here](https://linkedin.com/in/nickbwalley)
  
 ## Toolkit
  
-**AI & Agents:** Claude · OpenAI · LangChain · n8n · OpenClaw
-**Engineering:** Python · TypeScript · Node.js · FastAPI
-**Infrastructure:** AWS · Docker · PostgreSQL · Redis
+- **AI & Agents:** . Claude · OpenAI Codex · LangChain · n8n · OpenClaw
+- **Engineering:** · Python · Javascript / TypeScript · Node.js · FastAPI
+- **Infrastructure:** · AWS · Vercel · Docker · PostgreSQL · Redis
  
 ---
  
