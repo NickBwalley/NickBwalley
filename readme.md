@@ -3,7 +3,7 @@
 <img src="./assets/banner.svg" alt="Nick Bwalley, Founder & CEO, Agentic AI" width="100%"/>
 
 ### Founder & CEO, Agentible · Co-Founder, ReniHomes.
-**I ship SaaS products fast, build distribution systems that scales using AI Agents without adding headcount.**<br>
+**I ship SaaS products fast, build distribution systems that scales autonomously using AI Agents, without increasing headcount.**<br>
  
 Currently leading [agentible.dev](https://agentible.dev) on the road to $1M MRR.<br>
 Building in public with over 13,000+ followers on LinkedIn mostly founders and CEOs.<br>
