@@ -37,8 +37,8 @@ Check out my profile [here](https://linkedin.com/in/nickbwalley)
  
 | Company | Role | What it does |
 |---|---|---|
-| **[Agentible](https://agentible.dev)** | Founder & CEO | Agentic AI for B2B go-to-market: agents that find buyers, run outreach and keep the pipeline moving. |
-| **[ReniHomes](https://renihomes.com)** | Co-Founder | Property marketplace connecting tenants and buyers directly with landlords and sellers across all 47 counties in Kenya. |
+| **[Agentible](https://agentible.dev)** | Founder & CEO | Agentic AI for B2B go-to-market: agents that find buyers, runs cold outreach and follows-up autonomously. |
+| **[ReniHomes](https://renihomes.com)** | Co-Founder | Real-estate property management tool that connects buyers to sellers, tenants to landlords across all 47 counties in Kenya. |
  
 ---
  
