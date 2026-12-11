@@ -1,9 +1,12 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Nick%20Bwalley&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Founder%20%26%20CEO%20%7C%20Agentic%20AI&descAlignY=58&descColor=a78bfa&animation=fadeIn" width="100%"/>
+<img src="./assets/banner.svg" alt="Nick Bwalley, Founder & CEO, Agentic AI" width="100%"/>
  
 ### Founder & CEO, Agentible · Co-Founder, ReniHomes
-**I build companies around AI agents, and take them to market.**
+**I ship SaaS fast with AI agents, then build distribution that scales without adding headcount.**
+ 
+Currently taking [agentible.dev](https://agentible.dev) on the road to $1M MRR, building in public with over 13,000+ followers on LinkedIn mostly founders and CEOs.<br/>
+A technical leader who knows how to run projects, lead people and drive company growth.
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nickbwalley-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nickbwalley)
 [![Agentible](https://img.shields.io/badge/Agentible-agentible.dev-10B981?style=for-the-badge&logoColor=white)](https://agentible.dev)
