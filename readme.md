@@ -67,10 +67,6 @@ Check out my profile [here](https://linkedin.com/in/nickbwalley)
  
 ---
 
----
- 
-</br>
-
 ![](https://komarev.com/ghpvc/?username=NickBwalley&color=blue)
 
 ## 📊 My GitHub Stats
@@ -84,7 +80,7 @@ Check out my profile [here](https://linkedin.com/in/nickbwalley)
 ---
 ## 🤝 Let's Connect
 
-If you're a SaaS founder looking to scale revenue without scaling headcount or a developer curious about agentic AI systems let's talk.
+Are you a SaaS founder or company looking to partnership, distribution or scale revenue without scaling headcount, let's talk.
 
 <div align="center">
 
@@ -105,7 +101,7 @@ If you're a SaaS founder looking to scale revenue without scaling headcount or a
  
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nickbwalley)
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+<img src="./assets/footer.svg" alt="" width="100%"/>
  
 </div>
 
