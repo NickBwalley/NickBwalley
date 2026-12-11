@@ -71,6 +71,8 @@ I set the direction, make the calls on product and go-to-market, and stay close 
  
 </div>
 ---
+</br>
+
 ![](https://komarev.com/ghpvc/?username=NickBwalley&color=blue)
 
 ## 📊 My GitHub Stats
