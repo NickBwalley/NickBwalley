@@ -3,10 +3,11 @@
 <img src="./assets/banner.svg" alt="Nick Bwalley, Founder & CEO, Agentic AI" width="100%"/>
  
 ### Founder & CEO, Agentible · Co-Founder, ReniHomes
-**I ship SaaS fast with AI agents, then build distribution that scales without adding headcount.**
+**I ship SaaS Products like crazy and build distribution systems that scales using AI agents and without adding headcount.**
  
-Currently taking [agentible.dev](https://agentible.dev) on the road to $1M MRR, building in public with over 13,000+ followers on LinkedIn mostly founders and CEOs.<br/>
-A technical leader who knows how to run projects, lead people and drive company growth.
+- Currently leading [agentible.dev](https://agentible.dev) on the road to $1M MRR.
+- Building in public with over 13,000+ followers on LinkedIn mostly founders and CEOs.<br/>
+- A technical leader who knows how to run projects, lead people and drive company growth.
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nickbwalley-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nickbwalley)
 [![Agentible](https://img.shields.io/badge/Agentible-agentible.dev-10B981?style=for-the-badge&logoColor=white)](https://agentible.dev)
@@ -22,6 +23,7 @@ A technical leader who knows how to run projects, lead people and drive company 
 I'm **Nick Bwalley**, a founder and operator based in Nairobi, building for the US and Kenyan markets.
  
 I set the direction, make the calls on product and go-to-market, and stay close enough to the engineering to know what's real and what's hype. Six years as a software engineer means I can scope an AI system, judge the people building it, and get it in front of customers fast. I also work as a Forward Deployed AI Engineer, sitting with clients to turn agentic AI into working operations, and I write for 13,000+ founders and CEOs on LinkedIn.
+Check out my profile [![here](https://linkedin.com/in/nickbwalley)
  
 > *Vision is cheap. Leaders are judged by what ships, what sells, and who they bring with them.*
  
@@ -50,7 +52,7 @@ I set the direction, make the calls on product and go-to-market, and stay close 
  
 ## Open To
  
-- Executive roles in AI-first companies: **CTO, VP of AI / Engineering, Head of AI**
+- Executive roles in AI-first companies: **CO-Founder, VP of AI / Engineering, Head of AI, CEO / CTO**
 - Advising founders on turning agentic AI into revenue and leaner operations
 - Partnerships with operators and investors building in the US and East Africa
  
