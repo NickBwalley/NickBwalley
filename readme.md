@@ -16,10 +16,9 @@
  
 </div>
 <br>
-![](https://komarev.com/ghpvc/?username=NickBwalley&color=blue)
-<br>
 
---- 
+![](https://komarev.com/ghpvc/?username=NickBwalley&color=blue)
+
 ## About
  
 I'm **Nick Bwalley**, a founder and operator based in Nairobi, building for the US and Kenyan markets.
