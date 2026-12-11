@@ -66,17 +66,9 @@ Check out my profile [here](https://linkedin.com/in/nickbwalley)
 - **Infrastructure:** · AWS · Vercel · Docker · PostgreSQL · Redis
  
 ---
- 
-<div align="center">
- 
-**Building something ambitious with AI? Let's talk.**
- 
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nickbwalley)
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
- 
-</div>
+
 ---
+ 
 </br>
 
 ![](https://komarev.com/ghpvc/?username=NickBwalley&color=blue)
@@ -108,9 +100,12 @@ If you're a SaaS founder looking to scale revenue without scaling headcount or a
 </p>
 
 <div align="center">
-
+ 
+**Building something ambitious with AI? Let's talk.**
+ 
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nickbwalley)
+ 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
-
-*Always learning. Always shipping. Always building agents that work while you sleep.*
-
+ 
 </div>
+
