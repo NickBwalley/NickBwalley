@@ -15,10 +15,11 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-nickbwalley.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://nickbwalley.vercel.app)
  
 </div>
+---
 ![](https://komarev.com/ghpvc/?username=NickBwalley&color=blue)
 <br>
----
- 
+
+--- 
 ## About
  
 I'm **Nick Bwalley**, a founder and operator based in Nairobi, building for the US and Kenyan markets.
