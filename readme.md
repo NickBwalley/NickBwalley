@@ -24,7 +24,7 @@
 I'm **Nick Bwalley**, a founder and operator based in Nairobi, building for the US and Kenyan markets.
  
 I set the direction, make the calls on product and go-to-market, and stay close enough to the engineering to know what's real and what's hype. Six years as a software engineer means I can scope an AI system, judge the people building it, and get it in front of customers fast. I also work as a Forward Deployed AI Engineer, sitting with clients to turn agentic AI into working operations, and I write for 13,000+ founders and CEOs on LinkedIn.
-Check out my profile [![here](https://linkedin.com/in/nickbwalley)
+Check out my profile [here](https://linkedin.com/in/nickbwalley)
  
 > *Vision is cheap. Leaders are judged by what ships, what sells, and who they bring with them.*
  
