@@ -1,74 +1,75 @@
 <div align="center">
-
-<!-- Animated header banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Nick%20Bwalley&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Agentic%20AI%20Engineer%20%7C%20Founder%20%40%20Agentible&descAlignY=58&descColor=a78bfa&animation=fadeIn" width="100%"/>
-
-<!-- Typing animation -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+AI+Agents+that+work+while+you+sleep;100%2B+Agents+in+Production;Founder+%40+Agentible;Agentic+AI+%7C+LangChain+%7C+Claude+%7C+n8n+%7C+OpenClaw" alt="Typing SVG" />
-</a>
-
-<br/>
-
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Nick%20Bwalley&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Founder%20%26%20CEO%20%7C%20Agentic%20AI&descAlignY=58&descColor=a78bfa&animation=fadeIn" width="100%"/>
+ 
+### Founder & CEO, Agentible · Co-Founder, ReniHomes
+**I build companies around AI agents, and take them to market.**
+ 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-nickbwalley-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nickbwalley)
+[![Agentible](https://img.shields.io/badge/Agentible-agentible.dev-10B981?style=for-the-badge&logoColor=white)](https://agentible.dev)
+[![ReniHomes](https://img.shields.io/badge/ReniHomes-renihomes.com-F59E0B?style=for-the-badge&logoColor=white)](https://renihomes.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-nickbwalley.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://nickbwalley.vercel.app)
-[![Agentible](https://img.shields.io/badge/Company-Agentible-10B981?style=for-the-badge&logo=rocket&logoColor=white)](https://agentible.dev)
-
+ 
 </div>
-
+ 
 ---
-
-## 👋 Who Am I
-
-I'm **Nick Bwalley**, an Agentic AI Engineer and founder with a decade of experience building software and AI systems that don't just assist people, they *replace entire workflows*.
-
-I help **B2B SaaS companies scale without hiring more staff** by deploying intelligent AI agents that autonomously handle sales outreach, lead qualification, meeting booking, and RevOps operations 24/7, no supervision required.
-
-> *The best systems work hardest when you're not watching.*
-
+ 
+## About
+ 
+I'm **Nick Bwalley**, a founder and operator based in Nairobi, building for the US and Kenyan markets.
+ 
+I set the direction, make the calls on product and go-to-market, and stay close enough to the engineering to know what's real and what's hype. Six years as a software engineer means I can scope an AI system, judge the people building it, and get it in front of customers fast. I also work as a Forward Deployed AI Engineer, sitting with clients to turn agentic AI into working operations, and I write for 13,000+ founders and CEOs on LinkedIn.
+ 
+> *Vision is cheap. Leaders are judged by what ships, what sells, and who they bring with them.*
+ 
+<!-- Add proof here as soon as you have it: revenue, customers, team size, deals closed.
+     One real number beats every adjective on this page. -->
+ 
 ---
-
-## 🏢 Agentible - What I'm Building
-
-**[Agentible](https://agentible.dev)** is an AI-powered SDR platform that autonomously:
-
-- 🎯 Sources and qualifies leads
-- 📧 Executes personalized cold outreach
-- 📅 Books meetings directly into your calendar
-- 📊 Manages your entire top-of-funnel without a human SDR
-
-Built for B2B SaaS companies across SMB and enterprise segments who want to accelerate revenue without growing headcount.
-
-[![Agentible Website](https://img.shields.io/badge/Visit-agentible.dev-10B981?style=flat-square&logo=globe&logoColor=white)](https://agentible.dev)
-[![Agentible LinkedIn](https://img.shields.io/badge/Follow-Agentible%20on%20LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/company/agentible)
-
+ 
+## Companies
+ 
+| Company | Role | What it does |
+|---|---|---|
+| **[Agentible](https://agentible.dev)** | Founder & CEO | Agentic AI for B2B go-to-market: agents that find buyers, run outreach and keep the pipeline moving. |
+| **[ReniHomes](https://renihomes.com)** | Co-Founder | Property marketplace connecting tenants and buyers directly with landlords and sellers across all 47 counties in Kenya. |
+ 
 ---
-
-## 🛠️ My Tech Stack
-
+ 
+## How I Lead
+ 
+- **Strategy before code.** Pick the market, the customer and the problem first. Build second.
+- **Revenue is the scoreboard.** I lead go-to-market personally: customer discovery, positioning and the sales conversation.
+- **Small teams, big leverage.** People own judgment and relationships. Agents own everything repeatable.
+- **Ship, measure, decide.** Clear thresholds for when to double down, change course or stop.
+ 
+---
+ 
+## Open To
+ 
+- Executive roles in AI-first companies: **CTO, VP of AI / Engineering, Head of AI**
+- Advising founders on turning agentic AI into revenue and leaner operations
+- Partnerships with operators and investors building in the US and East Africa
+ 
+---
+ 
+## Toolkit
+ 
+**AI & Agents:** Claude · OpenAI · LangChain · n8n · OpenClaw
+**Engineering:** Python · TypeScript · Node.js · FastAPI
+**Infrastructure:** AWS · Docker · PostgreSQL · Redis
+ 
+---
+ 
 <div align="center">
-
-### 🤖 AI & Agents
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97706?style=for-the-badge&logo=anthropic&logoColor=white)
-![OpenClaw](https://img.shields.io/badge/OpenClaw-6D28D9?style=for-the-badge&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-### ⚙️ Engineering
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-### ☁️ Infrastructure
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
+ 
+**Building something ambitious with AI? Let's talk.**
+ 
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/nickbwalley)
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+ 
 </div>
-
 ---
 ![](https://komarev.com/ghpvc/?username=NickBwalley&color=blue)
 
